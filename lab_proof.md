@@ -29,3 +29,6 @@ Hardcoded values:
 2. Separate product preparation, API calling, and response parsing into focused functions: Give each part of the process its own small, clear job.
 3. Load the dataset once and reuse the image-encoding helper: Avoid repeating work and use the existing helper instead of duplicating its task.
 4. Move fixed settings into named constants or parameters: Put values that may change in easy-to-find places, so they can be updated without searching through the workflow.
+
+## What was refactored and Learnings:
+I refactored the product generator by separating product validation, prompt creation, image encoding, API requests, and response parsing into reusable helpers, with configurable settings collected as constants. The main challenge was keeping notebook cells in the right execution order and passing the correct values between functions. I learned that clear boundaries and helpful errors make the workflow easier to understand, reuse, and debug.
